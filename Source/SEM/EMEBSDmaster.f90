@@ -876,7 +876,7 @@ energyloop: do iE=Estart,1,-1
      do ix=1,numset
        svals(ix) = real(sum(Lgh(1:nns,1:nns)*Sgh(1:nns,1:nns,ix)))
      end do
-     occnorm = sum(real(nat(1:numset),kind=sgl) * & real(cell%ATOM_pos(1:numset,4),kind=sgl))
+     occnorm = sum(real(nat(1:numset),kind=sgl) * real(cell%ATOM_pos(1:numset,4),kind=sgl))
      svals = svals / occnorm
 
 ! and store the resulting svals values, applying point group symmetry where needed.
